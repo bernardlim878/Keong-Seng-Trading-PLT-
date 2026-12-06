@@ -21,8 +21,8 @@ export const CorporateFooter: React.FC = () => {
               </div>
               <p className="text-sm text-slate-300 leading-relaxed max-w-md">
                 Established Malaysian commercial interior construction and architectural plaster
-                ceiling specialist for shopping mall store openings, M&amp;E compliance, and
-                bare-shell reinstatement handovers.
+                ceiling specialist for shopping mall outlets and corporate office workspaces—delivering
+                new setups and bare-shell closure handovers.
               </p>
               <p className="text-xs text-slate-400 leading-relaxed">
                 {CONTACT_CONFIG.registrationNote}
@@ -37,12 +37,12 @@ export const CorporateFooter: React.FC = () => {
               <ul className="space-y-2.5 text-sm text-slate-300">
                 <li>
                   <a href="#heritage" className="hover:text-[#FAF9F6] transition-colors">
-                    Heritage &amp; Compliance
+                    Heritage &amp; Craftsmanship
                   </a>
                 </li>
                 <li>
                   <a href="#services" className="hover:text-[#FAF9F6] transition-colors">
-                    Opening &amp; Closing Services
+                    Setup &amp; Closure Services
                   </a>
                 </li>
                 <li>
@@ -109,7 +109,7 @@ export const CorporateFooter: React.FC = () => {
             <span>
               &copy; {currentYear} {CONTACT_CONFIG.companyName}. All rights reserved.
             </span>
-            <span>Malaysia Commercial Retail Fit-Out &amp; Reinstatement Specialists</span>
+            <span>Malaysia Mall &amp; Office Plaster Ceiling, Fit-Out &amp; Closure Specialists</span>
           </div>
         </div>
       </footer>
@@ -123,11 +123,11 @@ export const CorporateFooter: React.FC = () => {
           href={CONTACT_CONFIG.whatsappDirectUrl}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="WhatsApp Mall Project Desk"
+          aria-label="WhatsApp Commercial Project Desk"
           className="inline-flex items-center gap-2 px-4 py-2.5 bg-[#25D366] hover:bg-[#1FB857] text-[#0A111F] shadow-lg text-xs font-bold transition-colors whitespace-nowrap shrink-0"
         >
           <i className="fa-brands fa-whatsapp text-base" aria-hidden="true" />
-          <span>Mall Project Desk</span>
+          <span>Commercial Desk</span>
         </a>
       </div>
     </>

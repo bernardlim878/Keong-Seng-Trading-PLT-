@@ -11,16 +11,16 @@ export const ProtocolSection: React.FC = () => {
             <div className="flex items-center gap-3 mb-3">
               <span className="h-px w-8 bg-[#B5945B]" aria-hidden="true" />
               <span className="text-xs font-semibold uppercase tracking-wider text-[#B5945B]">
-                Mall Compliance Protocol
+                Execution Protocol
               </span>
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-[#FAF9F6] text-balance">
-              4-Stage Mall Execution &amp; Handover Discipline
+              4-Stage Mall &amp; Office Execution Discipline
             </h2>
           </div>
           <p className="text-sm sm:text-base text-slate-300 max-w-md leading-relaxed">
-            Every project follows an auditable commercial workflow designed around Malaysian
-            shopping centre fit-out manuals and tenancy deposit release criteria.
+            Every project follows an auditable physical workflow tailored to Malaysian shopping
+            centre and commercial office tower fit-out guidelines.
           </p>
         </div>
 

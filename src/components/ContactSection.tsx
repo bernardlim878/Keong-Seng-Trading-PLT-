@@ -91,16 +91,16 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
               <div className="flex items-center gap-3 mb-3">
                 <span className="h-px w-8 bg-[#B5945B]" aria-hidden="true" />
                 <span className="text-xs font-semibold uppercase tracking-wider text-[#9A7B46]">
-                  Site Inspection &amp; Tender Desk
+                  Site Inspection &amp; Quotation Desk
                 </span>
               </div>
               <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-[#101C33] text-balance">
-                Schedule Your Mall Site Assessment
+                Schedule Your Commercial Site Assessment
               </h2>
               <p className="mt-4 text-sm sm:text-base text-[#334155] leading-relaxed">
-                Share your lot details and target opening or handover date. Our senior project
-                estimator will attend on-site for laser measurement, Fit-Out Manual review, and an
-                itemized Bill of Quantities.
+                Share your retail lot or office floor details and target opening or closure date.
+                Our senior project estimator will attend on-site for laser measurement, building
+                guideline review, and an itemized scope quotation.
               </p>
             </div>
 
@@ -133,7 +133,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                 </div>
                 <div>
                   <span className="text-xs font-semibold uppercase tracking-wider text-[#9A7B46] block">
-                    Tender Email
+                    Project Email
                   </span>
                   <a
                     href={`mailto:${CONTACT_CONFIG.tenderEmail}`}
@@ -152,8 +152,8 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                 Direct Project Channels
               </h3>
               <p className="mt-1 text-xs text-slate-300">
-                Communicate directly with our commercial project and tender desk for urgent mall
-                inspections or BQ requests.
+                Communicate directly with our commercial project desk for urgent mall or office
+                inspections and quotation requests.
               </p>
 
               <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -180,7 +180,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                   className="flex items-center justify-center gap-2.5 px-3.5 py-3 bg-[#0A111F] hover:bg-[#B5945B]/15 border border-white/15 hover:border-[#B5945B] text-xs font-medium text-[#FAF9F6] transition-colors"
                 >
                   <i className="fa-regular fa-envelope text-xs text-[#B5945B]" aria-hidden="true" />
-                  <span className="truncate">Email Tender Desk</span>
+                  <span className="truncate">Email Project Desk</span>
                 </a>
               </div>
             </div>
@@ -193,7 +193,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                 Site Inspection &amp; Quotation Form
               </h3>
               <p className="mt-1 text-xs sm:text-sm text-[#334155]">
-                Submitting packages your project brief directly to our WhatsApp Mall Project Desk.
+                Submitting packages your project brief directly to our WhatsApp Commercial Project Desk.
               </p>
             </div>
 
@@ -284,7 +284,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                     htmlFor="mallName"
                     className="block text-xs font-semibold uppercase tracking-wider text-[#101C33] mb-1.5"
                   >
-                    Shopping Mall Name <span className="text-[#FF2442]">*</span>
+                    Mall / Office Building <span className="text-[#FF2442]">*</span>
                   </label>
                   <input
                     id="mallName"
@@ -293,7 +293,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                     required
                     value={formData.mallName}
                     onChange={(e) => handleFieldChange('mallName', e.target.value)}
-                    placeholder="e.g., Pavilion KL"
+                    placeholder="e.g., Pavilion KL or Menara TRX"
                     aria-invalid={Boolean(errors.mallName)}
                     className={`w-full px-3.5 py-2.5 text-sm bg-[#FAF9F6] border text-[#101C33] focus:outline-none focus:ring-2 focus:ring-[#B5945B] ${
                       errors.mallName ? 'border-[#FF2442]' : 'border-[#101C33]/20'
@@ -311,7 +311,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                     htmlFor="lotSizeSqFt"
                     className="block text-xs font-semibold uppercase tracking-wider text-[#101C33] mb-1.5"
                   >
-                    Estimated Lot Size (sq.ft)
+                    Estimated Size (sq.ft)
                   </label>
                   <input
                     id="lotSizeSqFt"
@@ -352,6 +352,47 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
               </div>
 
               <div>
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                  <label
+                    htmlFor="googleMapsLink"
+                    className="block text-xs font-semibold uppercase tracking-wider text-[#101C33]"
+                  >
+                    Google Maps Location Link
+                  </label>
+                  <a
+                    href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                      formData.mallName.trim()
+                        ? `${formData.mallName.trim()} Malaysia`
+                        : 'Kuala Lumpur Malaysia'
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-xs font-medium text-[#9A7B46] hover:text-[#101C33] transition-colors"
+                  >
+                    <i className="fa-solid fa-location-dot text-[11px]" aria-hidden="true" />
+                    <span>Find on Google Maps</span>
+                  </a>
+                </div>
+                <input
+                  id="googleMapsLink"
+                  name="googleMapsLink"
+                  type="url"
+                  value={formData.googleMapsLink}
+                  onChange={(e) => handleFieldChange('googleMapsLink', e.target.value)}
+                  placeholder="Paste Google Maps share link (e.g., https://maps.app.goo.gl/...)"
+                  aria-invalid={Boolean(errors.googleMapsLink)}
+                  className={`w-full px-3.5 py-2.5 text-sm bg-[#FAF9F6] border text-[#101C33] focus:outline-none focus:ring-2 focus:ring-[#B5945B] ${
+                    errors.googleMapsLink ? 'border-[#FF2442]' : 'border-[#101C33]/20'
+                  }`}
+                />
+                {errors.googleMapsLink && (
+                  <p role="alert" className="mt-1 text-xs text-[#FF2442]">
+                    {errors.googleMapsLink}
+                  </p>
+                )}
+              </div>
+
+              <div>
                 <label
                   htmlFor="scopeNotes"
                   className="block text-xs font-semibold uppercase tracking-wider text-[#101C33] mb-1.5"
@@ -364,7 +405,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                   rows={4}
                   value={formData.scopeNotes}
                   onChange={(e) => handleFieldChange('scopeNotes', e.target.value)}
-                  placeholder="Share lot number, ceiling height requirements, night-shift constraints, or landlord handover checklist notes..."
+                  placeholder="Share lot or office suite number, plaster ceiling requirements, night-shift constraints, or building handover checklist notes..."
                   className="w-full px-3.5 py-2.5 text-sm bg-[#FAF9F6] border border-[#101C33]/20 text-[#101C33] focus:outline-none focus:ring-2 focus:ring-[#B5945B]"
                 />
               </div>
@@ -392,7 +433,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                 <div className="flex items-center justify-between gap-3">
                   <span className="text-xs font-semibold uppercase tracking-wider text-[#101C33] inline-flex items-center gap-2">
                     <i className="fa-solid fa-circle-check text-[#9A7B46]" aria-hidden="true" />
-                    <span>Inquiry Packaged for Mall Project Desk</span>
+                    <span>Inquiry Packaged for Commercial Project Desk</span>
                   </span>
                   <button
                     type="button"

@@ -3,8 +3,8 @@ import { CONTACT_CONFIG } from '../config/contactConfig';
 
 const NAV_LINKS = [
   { href: '#heritage', label: 'Heritage' },
-  { href: '#services', label: 'Opening & Closing Services' },
-  { href: '#compliance', label: 'Mall Compliance' },
+  { href: '#services', label: 'Setup & Closure' },
+  { href: '#compliance', label: 'Execution Protocol' },
   { href: '#track-record', label: 'Track Record' },
   { href: '#contact', label: 'Contact Us' },
 ] as const;

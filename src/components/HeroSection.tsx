@@ -40,13 +40,13 @@ export const HeroSection: React.FC = () => {
           </div>
 
           <h1 className="font-serif text-[clamp(2.25rem,4vw,3.75rem)] font-semibold leading-[1.12] tracking-tight text-[#FAF9F6] text-balance">
-            Precision Shopping Mall Fit-Outs &amp; Seamless Store Reinstatements.
+            Precision Mall &amp; Office Plaster Ceilings, Fit-Outs &amp; Seamless Closures.
           </h1>
 
           <p className="mt-6 text-base sm:text-lg leading-relaxed text-slate-200 max-w-2xl">
             Malaysia&apos;s trusted commercial interior and architectural plaster ceiling contractor for
-            new retail openings and bare-shell store closures. Engineered for strict mall fit-out
-            manuals, Bomba fire alignment, night-shift schedules, and 100% security deposit recovery.
+            shopping mall outlets and corporate office workspaces. Focused squarely on physical
+            store and office setups, custom ceiling craft, and punctual bare-shell closures.
           </p>
 
           {/* Dual Action Buttons */}
@@ -55,7 +55,7 @@ export const HeroSection: React.FC = () => {
               href="#contact"
               className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-[#B5945B] hover:bg-[#9A7B46] text-[#0A111F] text-sm font-semibold tracking-wide transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF9F6]"
             >
-              <span>Schedule Free Mall Site Visit</span>
+              <span>Schedule Free Site Visit</span>
               <i className="fa-solid fa-arrow-right text-xs" aria-hidden="true" />
             </a>
 

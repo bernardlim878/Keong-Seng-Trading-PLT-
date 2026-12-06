@@ -15,7 +15,7 @@ export const EndorsementsSection: React.FC = () => {
               </span>
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-[#101C33] text-balance">
-              Trusted by Retail Operations &amp; Franchise Leaders
+              Trusted by Retail Operations &amp; Office Facilities Leaders
             </h2>
           </div>
 
@@ -34,7 +34,7 @@ export const EndorsementsSection: React.FC = () => {
               <div className="text-[#B5945B] tracking-widest" aria-label="4.9 out of 5 stars">
                 ★★★★★
               </div>
-              <div className="mt-1 text-slate-300 tabular-nums">350+ Mall Units</div>
+              <div className="mt-1 text-slate-300 tabular-nums">350+ Mall &amp; Office Units</div>
             </div>
           </div>
         </div>

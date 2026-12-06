@@ -8,7 +8,7 @@ import { ResilientImage } from './ResilientImage';
 const FILTER_CATEGORIES: ProjectCategory[] = [
   'All Projects',
   'New Fit-Out',
-  'F&B & Ceiling',
+  'Office & Ceiling',
   'Reinstatement',
 ];
 
@@ -33,7 +33,7 @@ export const TrackRecordSection: React.FC = () => {
               </span>
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-[#101C33] text-balance">
-              Delivered Retail, F&amp;B &amp; Bare-Shell Handovers
+              Delivered Mall Retail, Office &amp; Bare-Shell Handovers
             </h2>
           </div>
 
@@ -64,10 +64,10 @@ export const TrackRecordSection: React.FC = () => {
           </div>
         </div>
 
-        {/* 3-Card Portfolio Grid */}
+        {/* Portfolio Grid (balanced 2-column executive layout for 4 projects) */}
         <div
           data-testid="portfolio-grid"
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+          className="grid grid-cols-1 md:grid-cols-2 gap-8"
         >
           {visibleProjects.map((project) => (
             <article

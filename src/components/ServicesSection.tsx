@@ -15,15 +15,16 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
           <div className="flex items-center gap-3 mb-3">
             <span className="h-px w-8 bg-[#B5945B]" aria-hidden="true" />
             <span className="text-xs font-semibold uppercase tracking-wider text-[#9A7B46]">
-              Opening &amp; Closing Lifecycle
+              Setup &amp; Closure Lifecycle
             </span>
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-[#101C33] text-balance">
-            Dual Core Capabilities for Every Retail Lease Milestone.
+            Dual Core Capabilities for Every Retail &amp; Office Milestone.
           </h2>
           <p className="mt-4 text-base text-[#334155] leading-relaxed">
-            One accountable contractor from key collection to lease exit. Compare our structured
-            turnkey deliverables for new mall store openings and bare-shell store closures.
+            One accountable contractor focused on physical interior works from key collection to
+            lease exit. Compare our turnkey deliverables for new mall or office setups and
+            bare-shell closures.
           </p>
         </div>
 
@@ -50,7 +51,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                         isClosing ? 'text-slate-300' : 'text-[#334155]'
                       }`}
                     >
-                      {isClosing ? 'Deposit Recovery Focus' : 'Turnkey Fit-Out Focus'}
+                      {isClosing ? 'Bare-Shell Handover Focus' : 'Turnkey Setup Focus'}
                     </span>
                   </div>
 

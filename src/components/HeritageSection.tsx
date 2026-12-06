@@ -25,8 +25,8 @@ export const HeritageSection: React.FC = () => {
                 &ldquo;Zero Penalties. Zero Delays.&rdquo;
               </blockquote>
               <figcaption className="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Our operational mandate across every KLCC, Pavilion, Mid Valley, and Klang Valley
-                mall handover since 2011.
+                Our operational mandate across every shopping mall retail lot and corporate office
+                workspace handover since 2011.
               </figcaption>
             </figure>
           </div>
@@ -36,25 +36,26 @@ export const HeritageSection: React.FC = () => {
             <div className="flex items-center gap-3 mb-3">
               <span className="h-px w-8 bg-[#B5945B]" aria-hidden="true" />
               <span className="text-xs font-semibold uppercase tracking-wider text-[#9A7B46]">
-                15+ Years Mall Compliance Authority
+                15+ Years Mall &amp; Office Specialist
               </span>
             </div>
 
             <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-[#101C33] leading-tight text-balance">
-              Built for Mall Management Scrutiny &amp; Tight Handover Windows.
+              Built for Building Management Standards &amp; Tight Handover Windows.
             </h2>
 
             <p className="mt-5 text-base text-[#334155] leading-relaxed">
-              Shopping mall retail construction operates under vastly stricter rules than standalone
-              shop-lots. For over fifteen years, our project directors, master plasterers, and
-              M&amp;E coordinators have worked directly alongside Mall Fit-Out Teams, Tenancy
-              Engineers, and Bomba inspectors across Malaysia&apos;s premier retail destinations.
+              Shopping mall units and corporate office towers operate under strict renovation rules,
+              service-lift windows, and acoustic hours. For over fifteen years, our project
+              directors, master plasterers, and site supervisors have worked smoothly alongside
+              building management teams across Malaysia&apos;s premier malls and office hubs.
             </p>
 
             <p className="mt-4 text-base text-[#334155] leading-relaxed">
-              Whether commissioning a flagship boutique ceiling or stripping a closing unit back to
-              bare shell on a strict 10-night clock, we eliminate permit rejections, hoarding fines,
-              and landlord security deposit deductions.
+              Whether crafting curved boutique plaster ceilings, installing acoustic office
+              partitions, or stripping a closing store or office back to bare shell on a strict
+              night-shift schedule, we focus strictly on dependable physical setup and handover
+              execution.
             </p>
 
             {/* Two Feature Highlights */}

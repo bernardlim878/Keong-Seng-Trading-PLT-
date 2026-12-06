@@ -1,6 +1,6 @@
 # Keong Seng Trading PLT — Corporate Website
 
-Commercial Interior Fit-Out, Architectural Plaster Ceiling & Shopping Mall Store Reinstatement Contractor (Malaysia).
+Commercial Interior Fit-Out, Architectural Plaster Ceiling & Store / Office Bare-Shell Reinstatement Contractor (Malaysia).
 
 ## Customize Contact & Social Details
 

@@ -1,12 +1,13 @@
 import portfolioBareshellImg from '../assets/images/portfolio_bareshell_reinstatement_1796516516988.jpg';
 import portfolioFashionImg from '../assets/images/portfolio_fashion_boutique_1796516515516.jpg';
 import portfolioFbCafeImg from '../assets/images/portfolio_fb_cafe_1796516516440.jpg';
+import portfolioOfficeImg from '../assets/images/portfolio_office_ceiling_1796532851894.jpg';
 import type { ServiceOption } from '../utils/whatsapp';
 
 export const HERO_METRICS = [
-  { value: '15+ Years', label: 'Mall Experience' },
-  { value: '350+', label: 'Retail Units Delivered' },
-  { value: '100%', label: 'Deposit Handover Pass Rate' },
+  { value: '15+ Years', label: 'Commercial Experience' },
+  { value: '350+', label: 'Mall & Office Units' },
+  { value: '100%', label: 'On-Time Handover Rate' },
   { value: '4.9 ★', label: 'Verified Client Rating' },
 ] as const;
 
@@ -15,13 +16,13 @@ export const HERITAGE_HIGHLIGHTS = [
     title: 'Architectural Plaster Ceilings',
     iconClass: 'fa-solid fa-compass-drafting',
     description:
-      'Fire-rated gypsum systems, multi-tier bulkheads, acoustic baffles, and seamless L-box cove lighting engineered around mall M&E and Bomba sprinkler grids.',
+      'Flush gypsum systems, multi-tier bulkheads, acoustic office ceilings, partition walls, and seamless L-box cove lighting built to retail and corporate workplace standards.',
   },
   {
-    title: 'Mall Management Liaison',
+    title: 'Management & Permit Liaison',
     iconClass: 'fa-solid fa-file-shield',
     description:
-      'End-to-end submission of tenant fit-out drawings, work permits, Contractor All Risks (CAR) insurance, public liability policies, and full-height hoarding compliance.',
+      'Smooth coordination of renovation applications, work permits, Contractor All Risks (CAR) insurance, public liability policies, and hoarding compliance for malls and office towers.',
   },
 ] as const;
 
@@ -39,60 +40,60 @@ export const SERVICE_COMPARISON: ServiceComparisonItem[] = [
   {
     id: 'opening',
     phaseLabel: 'Phase 01',
-    title: 'New Store Opening & Fit-Out',
-    subtitle: 'Turnkey retail & F&B build-outs engineered for strict mall opening deadlines.',
-    targetService: 'New Store Opening (Mall Fit-Out & Ceiling)',
-    ctaLabel: 'Select Opening Scope',
+    title: 'New Store & Office Setup',
+    subtitle: 'Turnkey plaster ceiling and interior build-outs for shopping mall outlets and corporate office workspaces.',
+    targetService: 'New Setup (Mall & Office Plaster Ceiling / Fit-Out)',
+    ctaLabel: 'Select Setup Scope',
     items: [
       {
-        heading: 'Mall Hoarding & Perimeter Protection',
+        heading: 'Mall & Tower Hoarding Protection',
         detail:
-          'Fire-retardant timber or gypsum hoarding built to exact mall graphic and height specifications, plus common-corridor floor protection.',
+          'Timber or gypsum perimeter hoarding built to building management height and graphic rules, plus common-corridor and lift-lobby floor protection.',
       },
       {
         heading: 'Custom Plaster Ceilings & Bulkheads',
         detail:
-          'Precision galvanized framing, fire-rated plasterboard, curved architectural drops, recessed track channels, and warm L-box cove lighting.',
+          'Precision galvanized framing, flush gypsum plasterboard, acoustic office ceiling grids, curved architectural drops, and warm L-box cove lighting.',
       },
       {
-        heading: 'Shopfront Glazing & Bespoke Joinery',
+        heading: 'Office Partitions, Glazing & Joinery',
         detail:
-          '12mm tempered frameless shopfront glazing, motorized security shutters, display cabinetry, and durable commercial stone or timber flooring.',
+          'Gypsum and tempered glass meeting room partitions, retail shopfront glazing, display cabinetry, and durable commercial flooring finishes.',
       },
       {
-        heading: 'M&E Coordination & Bomba Compliance',
+        heading: 'Lighting Cutouts & Pre-Opening Readiness',
         detail:
-          'Sprinkler head realignment, smoke detector drop adjustments, DB load balancing, and certified testing prior to Mall Management pre-opening inspection.',
+          'Coordinated ceiling light cutouts, electrical conduit trunking prep, final paint touch-ups, and clean site handover ready for move-in or store launch.',
       },
     ],
   },
   {
     id: 'closing',
     phaseLabel: 'Phase 02',
-    title: 'Store Closure & Reinstatement',
-    subtitle: 'Systematic bare-shell restoration engineered to protect and recover 100% of your security deposit.',
-    targetService: 'Store Closure (Bare-Shell Reinstatement)',
-    ctaLabel: 'Select Reinstatement Scope',
+    title: 'Store & Office Closure Reinstatement',
+    subtitle: 'Systematic physical strip-out and bare-shell restoration so you vacate cleanly and pass landlord site checks on schedule.',
+    targetService: 'Store / Office Closure (Bare-Shell Reinstatement)',
+    ctaLabel: 'Select Closure Scope',
     items: [
       {
-        heading: 'Night-Shift Demolition & Cargo Lift Haulage',
+        heading: 'Night-Shift Demolition & Service Lift Haulage',
         detail:
-          'Controlled after-hours strip-out (10:30 PM – 6:30 AM) with bagged debris carting via designated mall service lifts and licensed disposal.',
+          'Controlled after-hours strip-out (10:30 PM – 6:30 AM) with bagged debris carting via designated mall or office cargo lifts and licensed disposal.',
       },
       {
-        heading: 'Base-Build Ceiling, Floor & Wall Restoration',
+        heading: 'Bare-Shell Ceiling, Floor & Wall Restoration',
         detail:
-          'Full hacking of tenant tiles/screed back to level slab, removal of false ceilings, patching of party walls, and two-coat base-build primer finishing.',
+          'Full hacking of tenant tiles and screed back to level slab, removal of false ceilings and office partitions, wall patching, and base-build primer finishing.',
       },
       {
-        heading: 'M&E Termination & Sprinkler Reset',
+        heading: 'Tenant Fixture & Signage Dismantling',
         detail:
-          'Safe disconnection of tenant sub-DB wiring, air-conditioning duct capping, plumbing termination, and restoration of base-build Bomba sprinkler grid.',
+          'Safe physical removal of built-in cabinetry, display counters, glass partitions, shopfront signage, and non-base-build interior fittings.',
       },
       {
-        heading: 'Joint Landlord Handover & Deposit Recovery',
+        heading: 'Joint Landlord Physical Walkthrough',
         detail:
-          'On-site walkthrough with Mall Fit-Out & Tenancy Engineers to clear every defect checklist item and secure signed handover release for deposit refund.',
+          'On-site inspection with Mall or Office Building Management to verify bare-shell physical condition and clear every physical reinstatement checklist item.',
       },
     ],
   },
@@ -101,31 +102,35 @@ export const SERVICE_COMPARISON: ServiceComparisonItem[] = [
 export const PROTOCOL_STAGES = [
   {
     step: '01',
-    title: 'Site Audit & Tenant Manual Review',
+    title: 'Site Audit & Building Manual Review',
     description:
-      'Laser measurement of the retail lot, existing M&E/sprinkler tap-off survey, and clause-by-clause review of the specific shopping mall Fit-Out & Reinstatement Manual.',
+      'Laser measurement of the retail lot or office floor, existing ceiling grid inspection, and careful review of your mall or corporate tower renovation guidelines.',
   },
   {
     step: '02',
-    title: 'Itemized BQ & Mall Permit Filing',
+    title: 'Itemized Scope & Permit Filing',
     description:
-      'Transparent Bill of Quantities with zero hidden variations, paired with submission of layout plans, CAR insurance, worker CIDB Green Cards, and night-work permits.',
+      'Clear itemized scope quotation paired with layout drawings, CAR insurance, worker CIDB Green Cards, and day or night work permit applications.',
   },
   {
     step: '03',
-    title: 'Controlled Night / Day Shift Execution',
+    title: 'Controlled Day / Night Shift Execution',
     description:
-      'Dedicated site supervisor managing acoustic-controlled hacking, dust barriers, architectural plaster ceiling framing, and daily photo progress logs to your operations team.',
+      'Dedicated site supervisor managing dust barriers, acoustic-controlled dismantling, architectural plaster ceiling framing, and daily photo progress updates.',
   },
   {
     step: '04',
-    title: 'Landlord Sign-Off & Deposit Release',
+    title: 'Landlord Technical Sign-Off',
     description:
-      'Joint technical inspection with Mall Management, immediate rectification of any punch-list remarks, and formal handover certification for full security deposit clearance.',
+      'Joint physical inspection with Mall or Office Building Management, immediate rectification of any punch-list remarks, and clean physical handover completion.',
   },
 ] as const;
 
-export type ProjectCategory = 'All Projects' | 'New Fit-Out' | 'F&B & Ceiling' | 'Reinstatement';
+export type ProjectCategory =
+  | 'All Projects'
+  | 'New Fit-Out'
+  | 'Office & Ceiling'
+  | 'Reinstatement';
 
 export interface PortfolioProject {
   id: string;
@@ -155,65 +160,78 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       'Multi-curve seamless gypsum ceiling with concealed linear cove illumination, champagne brass hanging fixtures, travertine tiling, and full-height tempered glass shopfront.',
   },
   {
+    id: 'corporate-office-ceiling',
+    title: 'Corporate Office Workspace & Plaster Ceiling',
+    category: 'Office & Ceiling',
+    mallLocation: 'KLCC & TRX Corporate Corridor, KL',
+    lotSize: '4,200 sq.ft',
+    duration: '30 Days',
+    outcome: 'On-Schedule Move-In',
+    image: portfolioOfficeImg,
+    imageAlt: 'Completed 4,200 sq.ft corporate office workspace featuring tiered architectural plaster ceiling, warm cove lighting, and bronze-framed acoustic glass meeting rooms',
+    summary:
+      'Tiered flush architectural plaster ceiling with warm L-box cove lighting, double-glazed aluminum boardroom partitions, acoustic drywall dividers, and walnut executive reception.',
+  },
+  {
     id: 'specialty-fb-cafe',
     title: 'Specialty F&B & Cafe Ceiling / Interior',
-    category: 'F&B & Ceiling',
+    category: 'Office & Ceiling',
     mallLocation: 'Petaling Jaya Lifestyle Mall, Selangor',
     lotSize: '3,100 sq.ft',
     duration: '35 Days',
-    outcome: 'Bomba & M&E Approved',
+    outcome: 'Handover Approved',
     image: portfolioFbCafeImg,
     imageAlt: 'Upscale 3,100 sq.ft specialty cafe featuring sculpted layered plaster ceiling and fluted timber counter',
     summary:
-      'Acoustic-rated stepped architectural plaster ceiling integrated with kitchen exhaust hood framing, floor waterproofing, terrazzo finishes, and custom oak service counter.',
+      'Sculpted stepped architectural plaster ceiling with concealed linear lighting, moisture-resistant back-of-house wall finishes, terrazzo flooring, and fluted oak service counter.',
   },
   {
     id: 'bareshell-reinstatement',
-    title: 'Retail Lot Bare-Shell Reinstatement',
+    title: 'Retail & Office Bare-Shell Reinstatement',
     category: 'Reinstatement',
     mallLocation: 'Mid Valley Commercial Belt, KL',
     lotSize: '1,850 sq.ft',
     duration: '9 Nights',
-    outcome: '100% Deposit Refunded',
+    outcome: 'First-Inspection Pass',
     image: portfolioBareshellImg,
-    imageAlt: 'Reinstated 1,850 sq.ft bare-shell retail unit with restored concrete soffit, sprinkler pipes, and leveled cement screed floor',
+    imageAlt: 'Reinstated 1,850 sq.ft bare-shell commercial unit with restored concrete soffit and leveled cement screed floor',
     summary:
-      'Accelerated night-shift strip-out, complete floor screed restoration, base-build fire sprinkler realignment, M&E capping, and first-inspection landlord clearance.',
+      'Accelerated night-shift strip-out, full hacking of partitions and false ceilings, floor screed leveling, perimeter wall restoration, and first-inspection physical clearance.',
   },
 ];
 
 export const CLIENT_ENDORSEMENTS = [
   {
     quote:
-      'They coordinated directly with the mall fit-out engineer on every sprinkler relocation and L-box ceiling detail. We opened four days ahead of our brand launch without a single penalty notice.',
+      'They coordinated every L-box ceiling detail and bulkhead alignment smoothly with mall management. We opened four days ahead of our brand launch without a single delay.',
     author: 'Rachel Tan',
     role: 'Regional Retail Operations Director',
     organization: 'Atelier Lumière Malaysia',
-    metric: '2,400 sq.ft · Zero Penalties',
+    metric: '2,400 sq.ft · Ahead of Schedule',
   },
   {
     quote:
-      'When we consolidated two outlets in Klang Valley, their night-shift reinstatement team stripped the entire unit back to bare shell in nine nights and secured our full RM 85,000 security deposit refund on the first joint inspection.',
+      'When we closed two retail outlets in Klang Valley, their night-shift reinstatement team stripped each unit back to bare shell in nine nights and passed the landlord physical handover inspection on the very first walkthrough.',
     author: 'Encik Hafizuddin Mansor',
     role: 'Head of Store Development',
     organization: 'Kopi & Craft Holdings Sdn Bhd',
-    metric: '100% Security Deposit Recovered',
+    metric: '9 Nights · First-Pass Handover',
   },
   {
     quote:
-      'Their plaster ceiling finishing is surgical. Clean shadow gaps, dead-level bulkheads, and transparent itemized quotations that our finance board can sign off immediately.',
+      'Their plaster ceiling and partition workmanship is surgical across both our shopping mall stores and our Petaling Jaya corporate office—clean shadow gaps, dead-level bulkheads, and always delivered on time.',
     author: 'Kenneth Chong',
-    role: 'Franchise Managing Partner',
+    role: 'Managing Partner',
     organization: 'Nordic Living Concepts',
-    metric: '6 Outlets Delivered Since 2019',
+    metric: 'Mall & Office Projects Since 2019',
   },
 ] as const;
 
 export const COVERAGE_MALLS = [
   'Suria KLCC & Pavilion KL',
-  'The Exchange TRX',
-  'Mid Valley & The Gardens',
-  'Sunway Pyramid & Velocity',
-  '1 Utama & Curve',
-  'IOI City Mall Putrajaya',
+  'TRX Mall & Corporate Office Towers',
+  'Mid Valley, Gardens & Bangsar South',
+  'Sunway Pyramid & Sunway Offices',
+  '1 Utama, Damansara & PJ Hubs',
+  'IOI City Mall & Putrajaya Towers',
 ] as const;

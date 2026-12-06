@@ -16,7 +16,7 @@ export const TopUtilityBar: React.FC = () => {
           </span>
           <span className="hidden md:inline-flex items-center gap-1.5 whitespace-nowrap">
             <i className="fa-regular fa-clock text-[#B5945B]" aria-hidden="true" />
-            <span>24/7 Mall Night-Work &amp; Fast-Track Scheduling</span>
+            <span>24/7 Mall &amp; Office Night-Work Scheduling</span>
           </span>
         </div>
 
