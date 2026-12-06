@@ -90,51 +90,16 @@ export const CorporateFooter: React.FC = () => {
                 </div>
               </div>
 
-              <div className="flex flex-wrap items-center gap-2.5 pt-2">
+              <div className="pt-2">
                 <a
                   href={CONTACT_CONFIG.social.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="WhatsApp"
-                  className="w-9 h-9 bg-[#101C33] border border-white/15 hover:border-[#25D366] text-slate-200 hover:text-[#25D366] flex items-center justify-center transition-colors"
+                  aria-label="WhatsApp Direct Desk"
+                  className="inline-flex items-center gap-2 px-4 py-2 bg-[#101C33] border border-white/15 hover:border-[#25D366] text-xs font-medium text-slate-200 hover:text-[#25D366] transition-colors"
                 >
-                  <i className="fa-brands fa-whatsapp text-sm" aria-hidden="true" />
-                </a>
-                <a
-                  href={CONTACT_CONFIG.social.facebook}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Facebook"
-                  className="w-9 h-9 bg-[#101C33] border border-white/15 hover:border-[#B5945B] text-slate-200 hover:text-[#B5945B] flex items-center justify-center transition-colors"
-                >
-                  <i className="fa-brands fa-facebook-f text-xs" aria-hidden="true" />
-                </a>
-                <a
-                  href={CONTACT_CONFIG.social.instagram}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Instagram"
-                  className="w-9 h-9 bg-[#101C33] border border-white/15 hover:border-[#B5945B] text-slate-200 hover:text-[#B5945B] flex items-center justify-center transition-colors"
-                >
-                  <i className="fa-brands fa-instagram text-sm" aria-hidden="true" />
-                </a>
-                <a
-                  href={CONTACT_CONFIG.social.tiktok}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="TikTok"
-                  className="w-9 h-9 bg-[#101C33] border border-white/15 hover:border-[#B5945B] text-slate-200 hover:text-[#B5945B] flex items-center justify-center transition-colors"
-                >
-                  <i className="fa-brands fa-tiktok text-xs" aria-hidden="true" />
-                </a>
-                <a
-                  href={CONTACT_CONFIG.social.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="LinkedIn"
-                  className="w-9 h-9 bg-[#101C33] border border-white/15 hover:border-[#B5945B] text-slate-200 hover:text-[#B5945B] flex items-center justify-center transition-colors"
-                >
-                  <i className="fa-brands fa-linkedin-in text-xs" aria-hidden="true" />
+                  <i className="fa-brands fa-whatsapp text-sm text-[#25D366]" aria-hidden="true" />
+                  <span>WhatsApp Direct Desk</span>
                 </a>
               </div>
             </div>

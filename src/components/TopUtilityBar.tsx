@@ -32,56 +32,26 @@ export const TopUtilityBar: React.FC = () => {
 
           <span className="h-3.5 w-px bg-white/15 shrink-0" aria-hidden="true" />
 
-          <nav aria-label="Corporate social media channels" className="flex items-center gap-3">
+          <nav aria-label="Direct contact channels" className="flex items-center gap-3">
+            <a
+              href={`mailto:${CONTACT_CONFIG.tenderEmail}`}
+              aria-label={`Email ${CONTACT_CONFIG.tenderEmail}`}
+              title={CONTACT_CONFIG.tenderEmail}
+              className="hidden sm:inline-flex items-center gap-1.5 text-slate-300 hover:text-[#B5945B] transition-colors p-1"
+            >
+              <i className="fa-regular fa-envelope text-xs text-[#B5945B]" aria-hidden="true" />
+              <span>{CONTACT_CONFIG.tenderEmail}</span>
+            </a>
             <a
               href={CONTACT_CONFIG.social.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp Direct Desk"
-              title="WhatsApp"
-              className="text-slate-300 hover:text-[#25D366] transition-colors p-1"
+              title="WhatsApp Direct Desk"
+              className="inline-flex items-center gap-1.5 text-slate-200 hover:text-[#25D366] transition-colors p-1"
             >
-              <i className="fa-brands fa-whatsapp text-sm" aria-hidden="true" />
-            </a>
-            <a
-              href={CONTACT_CONFIG.social.facebook}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook"
-              title="Facebook"
-              className="text-slate-300 hover:text-[#B5945B] transition-colors p-1"
-            >
-              <i className="fa-brands fa-facebook-f text-xs" aria-hidden="true" />
-            </a>
-            <a
-              href={CONTACT_CONFIG.social.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Instagram"
-              title="Instagram"
-              className="text-slate-300 hover:text-[#B5945B] transition-colors p-1"
-            >
-              <i className="fa-brands fa-instagram text-sm" aria-hidden="true" />
-            </a>
-            <a
-              href={CONTACT_CONFIG.social.tiktok}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="TikTok"
-              title="TikTok"
-              className="text-slate-300 hover:text-[#B5945B] transition-colors p-1"
-            >
-              <i className="fa-brands fa-tiktok text-xs" aria-hidden="true" />
-            </a>
-            <a
-              href={CONTACT_CONFIG.social.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              title="LinkedIn"
-              className="text-slate-300 hover:text-[#B5945B] transition-colors p-1"
-            >
-              <i className="fa-brands fa-linkedin-in text-xs" aria-hidden="true" />
+              <i className="fa-brands fa-whatsapp text-sm text-[#25D366]" aria-hidden="true" />
+              <span className="hidden md:inline">WhatsApp</span>
             </a>
           </nav>
         </div>

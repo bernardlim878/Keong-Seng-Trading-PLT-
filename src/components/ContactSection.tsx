@@ -146,65 +146,41 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
               </div>
             </div>
 
-            {/* Dedicated "Connect With Us" Channel Button Grid */}
+            {/* Dedicated "Connect With Us" Direct Channel Grid */}
             <div className="bg-[#101C33] text-[#FAF9F6] border border-[#B5945B]/35 p-6">
               <h3 className="font-serif text-xl font-semibold text-[#FAF9F6]">
-                Connect With Us
+                Direct Project Channels
               </h3>
               <p className="mt-1 text-xs text-slate-300">
-                Inspect recent mall ceiling progress logs and communicate directly with our project
-                desk.
+                Communicate directly with our commercial project and tender desk for urgent mall
+                inspections or BQ requests.
               </p>
 
-              <div className="mt-5 grid grid-cols-2 gap-3">
+              <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <a
                   href={CONTACT_CONFIG.social.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="col-span-2 flex items-center justify-center gap-2.5 px-3.5 py-3 bg-[#0A111F] hover:bg-[#25D366]/15 border border-white/15 hover:border-[#25D366] text-xs font-medium text-[#FAF9F6] transition-colors"
+                  className="sm:col-span-2 flex items-center justify-center gap-2.5 px-3.5 py-3 bg-[#0A111F] hover:bg-[#25D366]/15 border border-white/15 hover:border-[#25D366] text-xs font-medium text-[#FAF9F6] transition-colors"
                 >
                   <i className="fa-brands fa-whatsapp text-base text-[#25D366]" aria-hidden="true" />
                   <span className="truncate">WhatsApp Direct Desk (+60 19-272 0323)</span>
                 </a>
 
                 <a
-                  href={CONTACT_CONFIG.social.facebook}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2.5 px-3.5 py-3 bg-[#0A111F] hover:bg-[#B5945B]/15 border border-white/15 hover:border-[#B5945B] text-xs font-medium text-[#FAF9F6] transition-colors"
+                  href={CONTACT_CONFIG.phoneHref}
+                  className="flex items-center justify-center gap-2.5 px-3.5 py-3 bg-[#0A111F] hover:bg-[#B5945B]/15 border border-white/15 hover:border-[#B5945B] text-xs font-medium text-[#FAF9F6] transition-colors"
                 >
-                  <i className="fa-brands fa-facebook-f text-sm text-[#B5945B] w-4 text-center" aria-hidden="true" />
-                  <span className="truncate">Facebook</span>
+                  <i className="fa-solid fa-phone text-xs text-[#B5945B]" aria-hidden="true" />
+                  <span className="truncate">Call {CONTACT_CONFIG.phoneDisplay}</span>
                 </a>
 
                 <a
-                  href={CONTACT_CONFIG.social.instagram}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2.5 px-3.5 py-3 bg-[#0A111F] hover:bg-[#B5945B]/15 border border-white/15 hover:border-[#B5945B] text-xs font-medium text-[#FAF9F6] transition-colors"
+                  href={`mailto:${CONTACT_CONFIG.tenderEmail}`}
+                  className="flex items-center justify-center gap-2.5 px-3.5 py-3 bg-[#0A111F] hover:bg-[#B5945B]/15 border border-white/15 hover:border-[#B5945B] text-xs font-medium text-[#FAF9F6] transition-colors"
                 >
-                  <i className="fa-brands fa-instagram text-sm text-[#B5945B] w-4 text-center" aria-hidden="true" />
-                  <span className="truncate">Instagram</span>
-                </a>
-
-                <a
-                  href={CONTACT_CONFIG.social.tiktok}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2.5 px-3.5 py-3 bg-[#0A111F] hover:bg-[#B5945B]/15 border border-white/15 hover:border-[#B5945B] text-xs font-medium text-[#FAF9F6] transition-colors"
-                >
-                  <i className="fa-brands fa-tiktok text-sm text-[#B5945B] w-4 text-center" aria-hidden="true" />
-                  <span className="truncate">TikTok</span>
-                </a>
-
-                <a
-                  href={CONTACT_CONFIG.social.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2.5 px-3.5 py-3 bg-[#0A111F] hover:bg-[#B5945B]/15 border border-white/15 hover:border-[#B5945B] text-xs font-medium text-[#FAF9F6] transition-colors"
-                >
-                  <i className="fa-brands fa-linkedin-in text-sm text-[#B5945B] w-4 text-center" aria-hidden="true" />
-                  <span className="truncate">LinkedIn</span>
+                  <i className="fa-regular fa-envelope text-xs text-[#B5945B]" aria-hidden="true" />
+                  <span className="truncate">Email Tender Desk</span>
                 </a>
               </div>
             </div>
