@@ -1,4 +1,5 @@
 import React from 'react';
+import heroMallImg from '../assets/images/hero_mall_interior_1796516515110.jpg';
 import { CONTACT_CONFIG } from '../config/contactConfig';
 import { HERO_METRICS } from '../data/siteContent';
 import { ResilientImage } from './ResilientImage';
@@ -12,7 +13,7 @@ export const HeroSection: React.FC = () => {
       {/* Background Luxury Retail Mall Interior Photo + High-Contrast Navy Scrim */}
       <div className="absolute inset-0">
         <ResilientImage
-          src="/src/assets/images/hero_mall_interior_1796516515110.jpg"
+          src={heroMallImg}
           alt="Luxury shopping mall retail store interior with precision architectural plaster ceiling and warm cove lighting"
           fallbackTitle="Commercial Mall Retail Interior"
           className="w-full h-full object-cover object-center"

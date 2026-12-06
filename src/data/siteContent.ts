@@ -1,3 +1,6 @@
+import portfolioBareshellImg from '../assets/images/portfolio_bareshell_reinstatement_1796516516988.jpg';
+import portfolioFashionImg from '../assets/images/portfolio_fashion_boutique_1796516515516.jpg';
+import portfolioFbCafeImg from '../assets/images/portfolio_fb_cafe_1796516516440.jpg';
 import type { ServiceOption } from '../utils/whatsapp';
 
 export const HERO_METRICS = [
@@ -146,7 +149,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     lotSize: '2,400 sq.ft',
     duration: '28 Days',
     outcome: 'Zero-Defect Opening',
-    image: '/src/assets/images/portfolio_fashion_boutique_1796516515516.jpg',
+    image: portfolioFashionImg,
     imageAlt: 'Completed 2,400 sq.ft luxury fashion boutique with curved architectural plaster ceiling and recessed lighting',
     summary:
       'Multi-curve seamless gypsum ceiling with concealed linear cove illumination, champagne brass hanging fixtures, travertine tiling, and full-height tempered glass shopfront.',
@@ -159,7 +162,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     lotSize: '3,100 sq.ft',
     duration: '35 Days',
     outcome: 'Bomba & M&E Approved',
-    image: '/src/assets/images/portfolio_fb_cafe_1796516516440.jpg',
+    image: portfolioFbCafeImg,
     imageAlt: 'Upscale 3,100 sq.ft specialty cafe featuring sculpted layered plaster ceiling and fluted timber counter',
     summary:
       'Acoustic-rated stepped architectural plaster ceiling integrated with kitchen exhaust hood framing, floor waterproofing, terrazzo finishes, and custom oak service counter.',
@@ -172,7 +175,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     lotSize: '1,850 sq.ft',
     duration: '9 Nights',
     outcome: '100% Deposit Refunded',
-    image: '/src/assets/images/portfolio_bareshell_reinstatement_1796516516988.jpg',
+    image: portfolioBareshellImg,
     imageAlt: 'Reinstated 1,850 sq.ft bare-shell retail unit with restored concrete soffit, sprinkler pipes, and leveled cement screed floor',
     summary:
       'Accelerated night-shift strip-out, complete floor screed restoration, base-build fire sprinkler realignment, M&E capping, and first-inspection landlord clearance.',

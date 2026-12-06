@@ -1,4 +1,5 @@
 import React from 'react';
+import ceilingCraftImg from '../assets/images/ceiling_construction_craft_1796516515173.jpg';
 import { HERITAGE_HIGHLIGHTS } from '../data/siteContent';
 import { ResilientImage } from './ResilientImage';
 
@@ -11,7 +12,7 @@ export const HeritageSection: React.FC = () => {
           <div className="lg:col-span-6 relative flex flex-col">
             <div className="relative flex-1 min-h-[340px] sm:min-h-[420px] border border-[#101C33]/15 overflow-hidden bg-[#101C33]">
               <ResilientImage
-                src="/src/assets/images/ceiling_construction_craft_1796516515173.jpg"
+                src={ceilingCraftImg}
                 alt="Precision commercial architectural plaster ceiling framing and bulkhead installation inside a shopping mall unit"
                 fallbackTitle="Architectural Plaster Ceiling Works"
                 className="w-full h-full object-cover"
